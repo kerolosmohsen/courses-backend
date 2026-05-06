@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>إدارة الأعمال</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: #f8f9fa;
+        color: #2c3e50;
+        line-height: 1.8;
+        padding: 40px 20px;
+      }
+
+      .container {
+        max-width: 1100px;
+        margin: 0 auto;
+        background: white;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+      }
+
+      .course-header {
+        background: linear-gradient(135deg, #7c3aed 0%, #8b5cf6 100%);
+        color: white;
+        padding: 30px;
+        text-align: center;
+      }
+
+      .course-header h1 {
+        font-size: 32px;
+        margin-bottom: 10px;
+      }
+
+      .course-header p {
+        font-size: 18px;
+        opacity: 0.95;
+      }
+
+      .course-content {
+        display: grid;
+        grid-template-columns: 400px 1fr;
+        gap: 40px;
+        padding: 40px;
+      }
+
+      .course-image {
+        position: sticky;
+        top: 20px;
+        height: fit-content;
+      }
+
+      .course-image img {
+        width: 100%;
+        border-radius: 15px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+      }
+
+      .course-details {
+        padding-right: 20px;
+      }
+
+      .detail-section {
+        margin-bottom: 35px;
+      }
+
+      .detail-section h2 {
+        color: #7c3aed;
+        font-size: 24px;
+        margin-bottom: 15px;
+        padding-bottom: 10px;
+        border-bottom: 3px solid #e9ecef;
+      }
+
+      .detail-section p {
+        color: #5a6c7d;
+        font-size: 16px;
+        margin-bottom: 15px;
+      }
+
+      .detail-section ul {
+        list-style: none;
+        padding: 0;
+      }
+
+      .detail-section ul li {
+        color: #5a6c7d;
+        padding: 12px 0;
+        padding-right: 30px;
+        position: relative;
+        border-bottom: 1px solid #f1f3f5;
+      }
+
+      .detail-section ul li:before {
+        content: "✓";
+        position: absolute;
+        right: 0;
+        color: #7c3aed;
+        font-weight: bold;
+        font-size: 18px;
+      }
+
+      .info-box {
+        background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 50%);
+        padding: 20px;
+        border-radius: 10px;
+        margin: 20px 0;
+        border-right: 4px solid #7c3aed;
+      }
+
+      .info-box h3 {
+        color: #7c3aed;
+        font-size: 18px;
+        margin-bottom: 10px;
+      }
+
+      .info-box p {
+        color: #5a6c7d;
+        margin: 5px 0;
+      }
+
+      @media (max-width: 968px) {
+        .course-content {
+          grid-template-columns: 1fr;
+          gap: 30px;
+        }
+
+        .course-image {
+          position: relative;
+          top: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="course-header">
+        <h1>الدورة المهنية في إدارة الأعمال</h1>
+        <p>خذلك جاهز لأهم مقابلة - أكاديمية غاية الدولية</p>
+      </div>
+
+      <div class="course-content">
+        <div class="course-image">
+          <img
+            src="../img-pepole/WhatsApp Image 2025-12-10 at 18.26.33_df1409d9.jpg"
+            alt="إدارة الأعمال"
+          />
+        </div>
+
+        <div class="course-details">
+          <div class="detail-section">
+            <h2>📖 نبذة عن الدورة</h2>
+            <p>
+              دورة إدارة الأعمال هي برنامج تدريبي شامل يؤهلك لقيادة المنظمات
+              وإدارة العمليات التجارية بكفاءة واحترافية. تغطي الدورة جميع جوانب
+              إدارة الأعمال الحديثة من التخطيط الاستراتيجي والإدارة المالية إلى
+              التسويق والعمليات، مع التركيز على اتخاذ القرارات وتحقيق النمو
+              المستدام.
+            </p>
+          </div>
+
+          <div class="info-box">
+            <h3>⏱️ مدة الدورة</h3>
+            <p>50+ ساعة تدريبية</p>
+            <h3 style="margin-top: 15px">📜 الشهادة</h3>
+            <p>شهادة معتمدة من أكاديمية غاية الدولية</p>
+          </div>
+
+          <div class="detail-section">
+            <h2>🎯 ماذا ستتعلم في الدورة؟</h2>
+            <ul>
+              <li>أساسيات إدارة الأعمال ووظائفها الرئيسية</li>
+              <li>التخطيط الاستراتيجي ووضع الأهداف</li>
+              <li>الإدارة المالية وتحليل القوائم المالية</li>
+              <li>إدارة العمليات وتحسين الإنتاجية</li>
+              <li>استراتيجيات التسويق وإدارة العلامة التجارية</li>
+              <li>إدارة المشاريع والتخطيط الزمني</li>
+              <li>القيادة وإدارة الفرق</li>
+              <li>اتخاذ القرارات وحل المشكلات</li>
+              <li>إدارة التغيير والابتكار</li>
+              <li>تحليل السوق والمنافسة</li>
+            </ul>
+          </div>
+
+          <div class="detail-section">
+            <h2>✨ مميزات الدورة</h2>
+            <ul>
+              <li>تطبيقات عملية على حالات واقعية</li>
+              <li>نماذج جاهزة لخطط الأعمال والاستراتيجيات</li>
+              <li>ورش عمل في التخطيط الاستراتيجي</li>
+              <li>محاكاة لسيناريوهات إدارية متنوعة</li>
+              <li>حالات دراسية من شركات عالمية ناجحة</li>
+              <li>شهادة معتمدة في إدارة الأعمال</li>
+            </ul>
+          </div>
+
+          <div class="detail-section">
+            <h2>👥 من يمكنه الانضمام؟</h2>
+            <ul>
+              <li>المديرون التنفيذيون ورؤساء الأقسام</li>
+              <li>أصحاب الأعمال ورواد الأعمال</li>
+              <li>الموظفون الراغبون في التطور المهني</li>
+              <li>أي شخص يريد دخول مجال إدارة الأعمال</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

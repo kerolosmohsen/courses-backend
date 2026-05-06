@@ -1,0 +1,47 @@
+{
+  "short_name": "Ghayah Academy",
+  "name": "Ghayah Academy - Educational Excellence",
+  "description": "Premier educational programs and professional development courses",
+  "icons": [
+    {
+      "src": "/img/asset_4_page-0001__1_-removebg-preview.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/img/asset_4_page-0001__1_-removebg-preview.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/img/asset_4_page-0001__1_-removebg-preview.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/img/asset_4_page-0001__1_-removebg-preview.png",
+      "sizes": "540x720",
+      "type": "image/png",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "/img/asset_4_page-0001__1_-removebg-preview.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide"
+    }
+  ],
+  "start_url": "/pages/homepage.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#6ee7b7",
+  "background_color": "#0f1724",
+  "categories": ["education", "business", "productivity"],
+  "prefer_related_applications": false
+}

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>الدورة المهنية في إدارة المشروعات</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: #f8f9fa;
+        color: #2c3e50;
+        line-height: 1.8;
+        padding: 40px 20px;
+      }
+
+      .container {
+        max-width: 1100px;
+        margin: 0 auto;
+        background: white;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+      }
+
+      .course-header {
+        background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+        color: white;
+        padding: 30px;
+        text-align: center;
+      }
+
+      .course-header h1 {
+        font-size: 32px;
+        margin-bottom: 10px;
+      }
+
+      .course-header p {
+        font-size: 18px;
+        opacity: 0.95;
+      }
+
+      .course-content {
+        display: grid;
+        grid-template-columns: 400px 1fr;
+        gap: 40px;
+        padding: 40px;
+      }
+
+      .course-image {
+        position: sticky;
+        top: 20px;
+        height: fit-content;
+      }
+
+      .course-image img {
+        width: 100%;
+        border-radius: 15px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+      }
+
+      .course-details {
+        padding-right: 20px;
+      }
+
+      .detail-section {
+        margin-bottom: 35px;
+      }
+
+      .detail-section h2 {
+        color: #1e293b;
+        font-size: 24px;
+        margin-bottom: 15px;
+        padding-bottom: 10px;
+        border-bottom: 3px solid #e9ecef;
+      }
+
+      .detail-section p {
+        color: #5a6c7d;
+        font-size: 16px;
+        margin-bottom: 15px;
+      }
+
+      .detail-section ul {
+        list-style: none;
+        padding: 0;
+      }
+
+      .detail-section ul li {
+        color: #5a6c7d;
+        padding: 12px 0;
+        padding-right: 30px;
+        position: relative;
+        border-bottom: 1px solid #f1f3f5;
+      }
+
+      .detail-section ul li:before {
+        content: "✓";
+        position: absolute;
+        right: 0;
+        color: #1e293b;
+        font-weight: bold;
+        font-size: 18px;
+      }
+
+      .info-box {
+        background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 50%);
+        padding: 20px;
+        border-radius: 10px;
+        margin: 20px 0;
+        border-right: 4px solid #1e293b;
+      }
+
+      .info-box h3 {
+        color: #1e293b;
+        font-size: 18px;
+        margin-bottom: 10px;
+      }
+
+      .info-box p {
+        color: #5a6c7d;
+        margin: 5px 0;
+      }
+
+      @media (max-width: 968px) {
+        .course-content {
+          grid-template-columns: 1fr;
+          gap: 30px;
+        }
+
+        .course-image {
+          position: relative;
+          top: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="course-header">
+        <h1>الدورة المهنية في إدارة المشروعات</h1>
+        <p>خذلك جاهز لأهم مقابلة - أكاديمية غاية الدولية</p>
+      </div>
+
+      <div class="course-content">
+        <div class="course-image">
+          <img
+            src="../img-course/ادارة مشروعات.png"
+            alt="الدورة المهنية في إدارة المشروعات"
+            onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22500%22%3E%3Crect width=%22400%22 height=%22500%22 fill=%22%231e293b%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2232%22 font-family=%22Arial%22%3E%F0%9F%93%8B%3C/text%3E%3Ctext x=%2250%25%22 y=%2258%25%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2224%22 font-family=%22Arial%22%3E%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%A7%D8%AA%3C/text%3E%3C/svg%3E';"
+          />
+        </div>
+
+        <div class="course-details">
+          <div class="detail-section">
+            <h2>📖 نبذة عن الدورة</h2>
+            <p>
+              الدورة المهنية في إدارة المشروعات هي برنامج تدريبي شامل يؤهلك
+              لإدارة المشاريع باحترافية من البداية حتى النهاية. تغطي الدورة جميع
+              مراحل إدارة المشروعات وفق المعايير العالمية، مع التركيز على
+              الأدوات والتقنيات الحديثة لضمان تسليم المشاريع في الوقت المحدد
+              وبالجودة المطلوبة وضمن الميزانية.
+            </p>
+          </div>
+
+          <div class="info-box">
+            <h3>⏱️ مدة الدورة</h3>
+            <p>50+ ساعة تدريبية</p>
+            <h3 style="margin-top: 15px">📜 الشهادة</h3>
+            <p>شهادة معتمدة من أكاديمية غاية الدولية</p>
+          </div>
+
+          <div class="detail-section">
+            <h2>🎯 ماذا ستتعلم في الدورة؟</h2>
+            <ul>
+              <li>أساسيات إدارة المشروعات ودورة حياة المشروع</li>
+              <li>التخطيط الاستراتيجي للمشاريع وتحديد الأهداف</li>
+              <li>إدارة نطاق المشروع والمتطلبات</li>
+              <li>إعداد الجداول الزمنية باستخدام Microsoft Project</li>
+              <li>إدارة الميزانية والتكاليف والموارد</li>
+              <li>إدارة المخاطر واستراتيجيات التعامل معها</li>
+              <li>إدارة فرق العمل والتواصل الفعال</li>
+              <li>إدارة الجودة ومعايير التسليم</li>
+              <li>منهجيات إدارة المشاريع (Agile, Waterfall, Scrum)</li>
+              <li>مراقبة الأداء والتقارير التنفيذية</li>
+            </ul>
+          </div>
+
+          <div class="detail-section">
+            <h2>✨ مميزات الدورة</h2>
+            <ul>
+              <li>تدريب على إدارة مشاريع حقيقية ودراسات حالة</li>
+              <li>استخدام برامج إدارة المشاريع الاحترافية</li>
+              <li>شهادة معترف بها دولياً في إدارة المشاريع</li>
+              <li>نماذج وأدوات جاهزة للتطبيق الفوري</li>
+              <li>ورش عمل تطبيقية وتمارين عملية</li>
+              <li>تأهيل للحصول على شهادات PMP و PRINCE2</li>
+            </ul>
+          </div>
+
+          <div class="detail-section">
+            <h2>👥 من يمكنه الانضمام؟</h2>
+            <ul>
+              <li>مديرو المشاريع الحاليون والطموحون</li>
+              <li>قادة الفرق والمشرفون على المشاريع</li>
+              <li>المهندسون والفنيون العاملون في المشاريع</li>
+              <li>أي شخص يريد احتراف إدارة المشروعات</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

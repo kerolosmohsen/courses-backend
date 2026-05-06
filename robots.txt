@@ -1,0 +1,43 @@
+# Ghayah Academy SEO Configuration
+# Last Updated: December 2025
+
+# Allow all bots to crawl the entire site
+User-agent: *
+Allow: /
+Allow: /pages/
+Allow: /css/
+Allow: /js/
+Allow: /img/
+Allow: /img-course/
+Allow: /img-pepole/
+
+# Specific rules for Google
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+# Specific rules for Bing
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Block bad bots
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+# Sitemap locations
+Sitemap: https://ghayahacademy.netlify.app/sitemap.xml
+Sitemap: https://ghayahacademy.netlify.app/pages/sitemap.xml
+Sitemap: https://ghayahacademy.netlify.app/pages/sitemap.xml?sa=true
+
+# Additional sitemap if needed
+# Sitemap: https://ghayahacademy.netlify.app/sitemap-courses.xml
+
+# Crawl-delay for all other bots (1 second)
+Crawl-delay: 1
+
+# Request-rate (requests per second)
+Request-rate: 30/60

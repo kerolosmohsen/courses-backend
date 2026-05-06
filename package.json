@@ -1,0 +1,12 @@
+{
+  "name": "ghayah-academy",
+  "version": "1.0.0",
+  "description": "Ghayah Academy - Premier Educational Excellence (Pure CSS - No Tailwind)",
+  "main": "index.html",
+  "scripts": {
+    "dev": "echo 'Pure CSS project - No build process needed'"
+  },
+  "author": "",
+  "license": "MIT",
+  "note": "This project has been converted from Tailwind CSS to pure CSS. All styling is now in css/clean.css"
+}

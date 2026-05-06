@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>الدورة المهنية في المساعد الإداري</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: #f8f9fa;
+        color: #2c3e50;
+        line-height: 1.8;
+        padding: 40px 20px;
+      }
+
+      .container {
+        max-width: 1100px;
+        margin: 0 auto;
+        background: white;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+      }
+
+      .course-header {
+        background: linear-gradient(135deg, #4834df 0%, #3742fa 100%);
+        color: white;
+        padding: 30px;
+        text-align: center;
+      }
+
+      .course-header h1 {
+        font-size: 32px;
+        margin-bottom: 10px;
+      }
+
+      .course-header p {
+        font-size: 18px;
+        opacity: 0.95;
+      }
+
+      .course-content {
+        display: grid;
+        grid-template-columns: 400px 1fr;
+        gap: 40px;
+        padding: 40px;
+      }
+
+      .course-image {
+        position: sticky;
+        top: 20px;
+        height: fit-content;
+      }
+
+      .course-image img {
+        width: 100%;
+        border-radius: 15px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+      }
+
+      .course-details {
+        padding-right: 20px;
+      }
+
+      .detail-section {
+        margin-bottom: 35px;
+      }
+
+      .detail-section h2 {
+        color: #4834df;
+        font-size: 24px;
+        margin-bottom: 15px;
+        padding-bottom: 10px;
+        border-bottom: 3px solid #e9ecef;
+      }
+
+      .detail-section p {
+        color: #5a6c7d;
+        font-size: 16px;
+        margin-bottom: 15px;
+      }
+
+      .detail-section ul {
+        list-style: none;
+        padding: 0;
+      }
+
+      .detail-section ul li {
+        color: #5a6c7d;
+        padding: 12px 0;
+        padding-right: 30px;
+        position: relative;
+        border-bottom: 1px solid #f1f3f5;
+      }
+
+      .detail-section ul li:before {
+        content: "✓";
+        position: absolute;
+        right: 0;
+        color: #4834df;
+        font-weight: bold;
+        font-size: 18px;
+      }
+
+      .info-box {
+        background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 50%);
+        padding: 20px;
+        border-radius: 10px;
+        margin: 20px 0;
+        border-right: 4px solid #4834df;
+      }
+
+      .info-box h3 {
+        color: #4834df;
+        font-size: 18px;
+        margin-bottom: 10px;
+      }
+
+      .info-box p {
+        color: #5a6c7d;
+        margin: 5px 0;
+      }
+
+      @media (max-width: 968px) {
+        .course-content {
+          grid-template-columns: 1fr;
+          gap: 30px;
+        }
+
+        .course-image {
+          position: relative;
+          top: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="course-header">
+        <h1>الدورة المهنية في المساعد الإداري</h1>
+        <p>خذلك جاهز لأهم مقابلة - أكاديمية غاية الدولية</p>
+      </div>
+
+      <div class="course-content">
+        <div class="course-image">
+          <img
+            src="../img/المساعد الاداري (1).jpg"
+            alt="الدورة المهنية في المساعد الإداري"
+            onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22500%22%3E%3Crect width=%22400%22 height=%22500%22 fill=%22%234834df%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2224%22 font-family=%22Arial%22%3E%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A%D8%A9%3C/text%3E%3Ctext x=%2250%25%22 y=%2255%25%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2220%22 font-family=%22Arial%22%3E%D9%81%D9%8A%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%20%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A%3C/text%3E%3C/svg%3E';"
+          />
+        </div>
+
+        <div class="course-details">
+          <div class="detail-section">
+            <h2>📖 نبذة عن الدورة</h2>
+            <p>
+              الدورة المهنية في المساعد الإداري هي برنامج تدريبي شامل مصمم
+              خصيصاً لتأهيلك للعمل كمساعد إداري محترف. تركز الدورة على تزويدك
+              بجميع المهارات العملية والمعرفية اللازمة للتميز في هذا المجال،
+              بدءاً من المهارات التقنية والتنظيمية وصولاً إلى مهارات التواصل
+              والعلاقات المهنية.
+            </p>
+          </div>
+
+          <div class="info-box">
+            <h3>⏱️ مدة الدورة</h3>
+            <p>40+ ساعة تدريبية</p>
+            <h3 style="margin-top: 15px">📜 الشهادة</h3>
+            <p>شهادة معتمدة من أكاديمية غاية الدولية</p>
+          </div>
+
+          <div class="detail-section">
+            <h2>🎯 ماذا ستتعلم في الدورة؟</h2>
+            <ul>
+              <li>المهام والمسؤوليات الأساسية للمساعد الإداري</li>
+              <li>مهارات التواصل الفعال والإتيكيت المهني</li>
+              <li>إدارة الوقت وترتيب الأولويات بكفاءة</li>
+              <li>
+                إتقان برامج Microsoft Office (Word, Excel, PowerPoint, Outlook)
+              </li>
+              <li>التنظيم وإدارة الملفات والأرشفة الإلكترونية</li>
+              <li>التخطيط وتنسيق الاجتماعات والفعاليات</li>
+              <li>خدمة العملاء ومهارات العلاقات العامة</li>
+              <li>الأخلاقيات المهنية والتعامل مع المعلومات السرية</li>
+              <li>كتابة المراسلات والتقارير الإدارية</li>
+              <li>حل المشكلات واتخاذ القرارات الإدارية</li>
+            </ul>
+          </div>
+
+          <div class="detail-section">
+            <h2>✨ مميزات الدورة</h2>
+            <ul>
+              <li>تدريب عملي مباشر على الحالات الواقعية</li>
+              <li>مدربون متخصصون بخبرات عملية واسعة</li>
+              <li>محتوى تدريبي محدث يواكب سوق العمل</li>
+              <li>شهادة معتمدة تعزز سيرتك الذاتية</li>
+              <li>مواد تدريبية شاملة ومراجع إضافية</li>
+              <li>جلسات تفاعلية وورش عمل تطبيقية</li>
+            </ul>
+          </div>
+
+          <div class="detail-section">
+            <h2>👥 من يمكنه الانضمام؟</h2>
+            <ul>
+              <li>الخريجون الجدد الراغبون في العمل الإداري</li>
+              <li>الموظفون الإداريون الحاليون لتطوير مهاراتهم</li>
+              <li>من يرغب في التحول إلى المجال الإداري</li>
+              <li>أي شخص يسعى لتحسين مهاراته التنظيمية والإدارية</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
